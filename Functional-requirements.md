@@ -9,18 +9,18 @@ This section outlines the functional requirements for the project, detailing the
 3. Each user should be able to view recommended songs, top songs, new songs, categories, and playlists.
 4. The system should allow searching for songs by title, artist, or album.
 
-### User and Role Management:
+## User and Role Management:
 5. Admins should be able to view, edit, or delete information about users, artists, and categories. They should also be able to block users.
 6. Users can submit a request to obtain the "Artist" role, which will be reviewed by the admin.
 7. Each user should be able to edit their personal information and delete their account.
 
-### Content Creation and Management:
+## Content Creation and Management:
 8. Users with the "Artist" role should be able to add their songs and create albums.
 9. Users should be able to create playlists and add songs to them.
 10. Users should be able to view their favorite songs and albums.
 
-### Content Moderation:
+## Content Moderation:
 11. Admins should be able to delete songs, albums, or playlists if they violate platform rules.
 
-### Admin Control Panel:
+## Admin Control Panel:
 12. Admins should have access to an interface for viewing and managing users, songs, and categories.
