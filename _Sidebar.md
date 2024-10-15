@@ -3,4 +3,4 @@
 
 
 ## Explore
-- [Home](Home)
+- [Functional requirements](Functional requirements)
