@@ -1,11 +1,11 @@
 # Overview
 This section outlines the functional requirements for the project, detailing the expected features and behaviors of the system. These requirements are crucial as they define how the platform will operate, ensuring a seamless experience for both listeners and artists. Implementing these requirements in their entirety is essential for the success of the project.
 
-### User Registration and Authentication:
+## User Registration and Authentication:
 1. The system should provide the ability to register a new user and authenticate an existing one.
 2. Users should be able to recover their password.
 
-### Viewing Music Content:
+## Viewing Music Content:
 3. Each user should be able to view recommended songs, top songs, new songs, categories, and playlists.
 4. The system should allow searching for songs by title, artist, or album.
 
