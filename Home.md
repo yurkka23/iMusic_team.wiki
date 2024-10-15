@@ -2,7 +2,7 @@
 
 This project is a **music streaming platform** that brings together artists and listeners on one interactive platform. Its main goal is to simplify access to music, create a space for discovering new artists, and allow users to personalize their music experience.
 
-## Benefits of the Project:
+## Benefit
 
 ### For Listeners:
 * Easy access to a vast collection of music tracks and albums.
