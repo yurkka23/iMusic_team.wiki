@@ -1,0 +1,2 @@
+## Overview
+This section details the non-functional requirements of the project, which specify the quality attributes and performance criteria that the system must meet. These requirements are vital as they ensure the platform operates efficiently, securely, and reliably.
