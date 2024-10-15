@@ -1,4 +1,4 @@
-# Welcome to the iMusic_team wiki!
+# Welcome to the iMusic wiki!
 
 This project is a **music streaming platform** that brings together artists and listeners on one interactive platform. Its main goal is to simplify access to music, create a space for discovering new artists, and allow users to personalize their music experience.
 
