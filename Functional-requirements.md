@@ -1,4 +1,5 @@
-# Functional requirements
+## Overview
+This section outlines the functional requirements for the project, detailing the expected features and behaviors of the system. These requirements are crucial as they define how the platform will operate, ensuring a seamless experience for both listeners and artists. Implementing these requirements in their entirety is essential for the success of the project.
 
 ### User Registration and Authentication:
 1. The system should provide the ability to register a new user and authenticate an existing one.
