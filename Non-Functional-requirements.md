@@ -3,11 +3,10 @@ This section details the non-functional requirements of the project, which speci
 
 ## Performance
 1. The response time for user actions (searching, viewing songs, loading playlists) should not exceed 5 seconds.
-
 ## Security
 2. User passwords must be stored in an encrypted format.
 
-## Reliability and Availability:
+## Reliability and Availability
 3. The system should be available 99.9% of the time to ensure continuous access for users to music content.
 
 ## Usability
