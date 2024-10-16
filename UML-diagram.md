@@ -8,3 +8,5 @@ The diagram highlights four actors:
 * Singer
 * Admin
 ![Use case diagram](https://github.com/yurkka23/iMusic_team/blob/main/images/Use-case%20diagram.png)
+
+***
