@@ -15,10 +15,9 @@ This diagram illustrates the architecture of a project based on the use of **Ang
 
 4. **API**:
    - The API is the backend component that responds to the Angular client's requests. It handles logic, data validation, authorization, etc.
-   - The API may be built using various technologies such as Node.js, ASP.NET, Java, or other backend frameworks.
 
 5. **Microsoft Server**:
-   - The API interacts with the database hosted on **Microsoft Server**, which could be Microsoft SQL Server or another database server that stores and manages information.
+   - The API interacts with the database hosted on **Microsoft Server**.
    - The API performs queries to the database to store or retrieve data, which is then passed back to the frontend.
 
 Thus, the architecture consists of an Angular frontend client, an API handling requests, and a Microsoft Server database for data storage and management.
