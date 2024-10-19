@@ -10,3 +10,5 @@
 ## Playlist Management System
 ![Playlist Management System  (1)](https://github.com/user-attachments/assets/ae033188-522b-421e-aedd-47504082e2f5)
 
+## Category Management System
+![Category Management System ](https://github.com/user-attachments/assets/8aced4cb-ecd6-45c6-a266-3e3a5508de58)
