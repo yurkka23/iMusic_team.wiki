@@ -3,3 +3,7 @@
 
 ## Song Management System
 ![Song Management System ](https://github.com/user-attachments/assets/7488bb29-8694-42e8-b4f3-dddf8e5051ea)
+
+## Album Management System
+![Album Management System ](https://github.com/user-attachments/assets/e08f3943-3dc0-48bd-9720-6d24beba945f)
+
