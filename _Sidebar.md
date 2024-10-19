@@ -7,3 +7,4 @@
 - [Non-Functional requirements](Non-Functional-requirements)
 - [UML diagram](UML-diagram)
 - [Architecture](Architecture)
+- [Concurrency (Code) flows](Concurrency (Code) flows)
