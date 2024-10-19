@@ -7,3 +7,6 @@
 ## Album Management System
 ![Album Management System ](https://github.com/user-attachments/assets/e08f3943-3dc0-48bd-9720-6d24beba945f)
 
+## Playlist Management System
+![Playlist Management System  (1)](https://github.com/user-attachments/assets/ae033188-522b-421e-aedd-47504082e2f5)
+
