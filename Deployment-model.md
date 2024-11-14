@@ -20,3 +20,5 @@ This deployment model illustrates a system architecture for a web application, f
    - The API communicates with the database using **TCP/IP** protocol, typical for database connections.
 
 This setup reflects a standard **three-tier architecture** (client, API, and database), emphasizing scalability and separation of concerns. 
+
+![Deployment model](https://github.com/yurkka23/iMusic_team/blob/main/images/Deployment%20model.png)
