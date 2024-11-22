@@ -9,3 +9,4 @@
 - [Architecture](Architecture)
 - [Concurrency (Code) flows](Concurrency-(Code)-flows)
 - [Deployment model](Deployment-model)
+- [Analytics model](Analytics-model)
