@@ -8,7 +8,7 @@ Table of functional metrics used to measure the effectiveness and performance of
 |3| **Content Views**| Song Type (recommended, trending, etc.), Time|Viewing Music Content| Tracks how often users view songs, categories, and playlists, reflecting content engagement.|
 |4| **Search Queries**| Query Type (song, artist, album), Success Rate| Viewing Music Content| Counts and evaluates searches performed, showing how well the search function meets user needs.|
 |5| **Songs Played**| Song Type, Playback Length, User Role| Viewing Music Content| Measures the number of songs played.|
-|6|**Playlists Created**| User Role, Playlist Size, Creation Date| Content Creation and Management| Tracks the number of playlists created.|
+|6| **Playlists Created**| User Role, Playlist Size, Creation Date| Content Creation and Management| Tracks the number of playlists created.|
 |7| **Songs Uploaded by Artists**| Song Type, Artist ID, Upload Date| Content Creation and Management| Measures how often artists upload new content.|
 |8| **Likes on Songs**| Song ID, User Role, Time| Content Creation and Viewing Music Content| Tracks user ratings of songs, showing preferences and satisfaction.|
 |9| **Shares of Songs/Playlists**| Content Type, Share Platform, User Role| Content Creation and Management| Measures how often users share content, indicating content popularity.|
@@ -23,22 +23,13 @@ Table of functional metrics used to measure the effectiveness and performance of
 
 **Goal**: Assess the depth of engagement for returning users. 
  
-* **Log In**  
-Metric: Login Rate  
+* User Onboarding: Tracks the number of users who sign up.
+* Active Participation: Measures the number of users who log in and actively engage with the platform over a specific period.
+* Engagement Duration: Reflects how long users stay on the platform during each visit, indicating their level of interest.
+* Content Interaction: Measures the number of songs played during a session, showing the extent of content engagement.
+* Personalization Actions: Tracks how many songs users add to their favorites, creates playlists and share content.
 
-* **Browse or Search Content**  
-Metric: Search Queries per Session  
-
-* **Play Songs**  
-Metric: Songs Played per Session  
-
-* **Create or Add to a Playlist**  
-Metric: Playlists Created and Modified 
-
-* **Share Content**  
-Metric: Shares of Songs/Playlists  
-
-
+**Metrics**: New User Registrations, Active Users, Average Session Duration, Retained Users, Songs Played, Favorite Songs per User, Playlists Created, Shares of Songs/Playlists
 
 This funnel highlights how users interact with content, revealing key behaviors and areas to improve engagement, such as playlist creation or content discovery.  
 
@@ -46,22 +37,13 @@ This funnel highlights how users interact with content, revealing key behaviors 
 
 **Goal**: Evaluate how users discover and interact with content.  
 
-* **View Recommended Songs or Albums**  
-Metric: Content Views by Type (recommended, trending, etc.)  
+* Content Discovery: Tracks how often users explore and view songs, albums, or playlists.
+* Search Exploration: Measures the frequency of search queries, showing how users actively look for specific content.
+* Content Consumption: Tracks the actual number of songs played by users.
+* Content Appreciation: Measures how many songs receive likes, indicating satisfaction with the content.
+* Social Sharing: Tracks the frequency of content being shared by users, reflecting social interaction and content popularity.
 
-* **Search for Songs**  
-Metric: Search Queries per Session  
-
-* **Play Songs**  
-Metric: Songs Played from Search Results  
-
-* **Like Songs**  
-Metric: Likes per Song  
-
-* **Share Content**  
-Metric: Shares of Songs/Playlists  
-
-
+**Metrics**: Content Views, Search Queries, Search Success Rate, Songs Played, Likes on Songs, Shares of Songs/Playlists
 
 This funnel helps measure the efficiency of content recommendation and search features, indicating how well the platform meets user preferences.  
 
