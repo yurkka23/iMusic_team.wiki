@@ -1,4 +1,4 @@
-# Analytics model
+
 Table of functional metrics used to measure the effectiveness and performance of the core functions, such as user engagement with content, user retention, and recommendation effectiveness. Each metric includes measures and its connection to functional requirements.
 
 |**№**|**Metric**|**Measures**|**Functional Requirements**|**Description**|
