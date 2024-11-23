@@ -11,3 +11,4 @@
 - [Deployment model](Deployment-model)
 - [Analytics model](Analytics-model)
 - [Monitoring & Alerting model](Monitoring-&-Alerting-model)
+- [Data model](Data-model)
