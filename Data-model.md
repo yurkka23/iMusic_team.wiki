@@ -102,22 +102,22 @@
 ### Data Classification and Retention Periods
 **User Data**
 Personally Identifiable Information (PII):
-Active users: Retain until the user deletes their account or as required by law.
-Inactive users: Retain for a defined period (e.g., 1 year) after the last activity.
-Deleted accounts: Maintain backups for a specific period for recovery purposes, then permanently delete.
-User-generated content: Retain as long as the associated user account is active or as required by law.
+* Active users: Retain until the user deletes their account or as required by law.
+* Inactive users: Retain for a defined period (e.g., 1 year) after the last activity.
+* Deleted accounts: Maintain backups for a specific period for recovery purposes, then permanently delete.
+* User-generated content: Retain as long as the associated user account is active or as required by law.
 
 **Content Data**
 Audio files, metadata, and playlists:
-Active content: Retain until deleted by the user or administrator or until license agreements expire.
-Deleted content: Maintain backups for a defined period, then permanently delete.
+* Active content: Retain until deleted by the user or administrator or until license agreements expire.
+* Deleted content: Maintain backups for a defined period, then permanently delete.
 
 **System Data**
-Logs: Retain for a defined period (6 months) for troubleshooting and analysis, then archive.
-Configurations: Retain for the lifetime of the system or until changes are made.
-Infrastructure data: Retain for the lifetime of the equipment or until it is replaced.
+* Logs: Retain for a defined period (6 months) for troubleshooting and analysis, then archive.
+* Configurations: Retain for the lifetime of the system or until changes are made.
+* Infrastructure data: Retain for the lifetime of the equipment or until it is replaced.
 
 **Recommendations**
-Regular review: Regularly review the data retention policy to ensure it aligns with changing business needs and legal requirements.
-Secure deletion: Implement secure data deletion methods to prevent data recovery.
-Automation: Automate data lifecycle management processes.
+* Regular review: Regularly review the data retention policy to ensure it aligns with changing business needs and legal requirements.
+* Secure deletion: Implement secure data deletion methods to prevent data recovery.
+* Automation: Automate data lifecycle management processes.
