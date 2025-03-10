@@ -1,7 +1,8 @@
 ## IMusic
 - [Home](Home)
 
-
+##Team
+- [Team Structure & Roles](Team-Structure-&-Roles)
 ## Explore
 - [Functional requirements](Functional-requirements)
 - [Non-Functional requirements](Non-Functional-requirements)
