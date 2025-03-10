@@ -20,13 +20,19 @@ The music streaming platform aims to bridge the gap between artists and listener
 **Key Objectives**
 
 ✅ Provide a seamless and intuitive music streaming experience.
+
 ✅ Enable artists to upload, promote their music.
+
 ✅ Implement personalized recommendations based on user preferences.
+
 ✅ Offer advanced search and playlist management features.
 
 **Metrics for Success**
 
 📌 User adoption rate (e.g., number of registered users within the first 6 months).
+
 📌 Engagement levels (e.g., average listening hours per user per month).
+
 📌 Artist retention rate (e.g., percentage of active artists after 6 months).
+
 📌 Platform uptime and performance metrics.
