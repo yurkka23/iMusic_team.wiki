@@ -88,3 +88,22 @@ The music streaming platform aims to bridge the gap between artists and listener
 |Design | $X 
 |Testing | $X 
 |Hosting & Infrastructure | $X 
+
+### 5. Project Stakeholders
+
+**Internal Stakeholders**
+
+* Project Team: PM, Developer, QA, Designer
+
+* Approval Authorities: Investors, Executive Team
+
+**External Stakeholders**
+
+**End Users: Artists & Listeners**
+
+**RACI Chart (Roles & Responsibilities)**
+|Task | Responsible | Accountable | Consulted | Informed
+|-----------------|-----------------|-----------------|-----------------|-----------------
+| Development | Developer | PM | Designer, QA | Stakeholders
+| Testing | QA Engineer | PM | Developer | Stakeholders
+| Design | Designer | PM | Developer | Stakeholders
