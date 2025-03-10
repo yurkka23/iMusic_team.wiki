@@ -1,6 +1,6 @@
 # Team members
 
-| **Role**                 | **Name**          |  
+| **Role**                 | **Name**            
 |--------------------------|------------------|-----------------------|  
 | **Project Manager(s)**   | Sofia Zahakailo/Maria Malashniak       | 
 | **Full Stack Developer** | Yurii Karabin    | 
