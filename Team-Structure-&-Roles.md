@@ -8,7 +8,7 @@
 | **UI/UX Designer**       | Maria Malashniak
 
 
-1. Project Manager
+**1. Project Manager**
 
 📌 Responsibilities:
 * Define project scope, goals, and deliverables.
@@ -16,7 +16,7 @@
 * Ensure smooth communication between all team members.
 * Handle documentation and overall project organization.
 
-2. Developer
+**2. Full Stack Developer**
 
 📌 Responsibilities:
 * Develop and maintain both frontend and backend of the platform.
@@ -24,7 +24,7 @@
 * Ensure database management and secure storage of music files.
 * Optimize performance and scalability of the system.
 
-3. Quality Assurance
+**3. Quality Assurance**
 
 📌 Responsibilities:
 * Develop and execute test plans and cases.
@@ -32,7 +32,7 @@
 * Identify, report, and track bugs to ensure platform stability.
 * Validate user experience and responsiveness across devices.
 
-4. UI/UX Designer
+**4. UI/UX Designer**
 
 📌 Responsibilities:
 * Create user-friendly and visually appealing designs.
