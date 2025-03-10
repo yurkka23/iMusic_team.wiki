@@ -36,3 +36,15 @@ The music streaming platform aims to bridge the gap between artists and listener
 📌 Artist retention rate (e.g., percentage of active artists after 6 months).
 
 📌 Platform uptime and performance metrics.
+
+
+### 3. Project Scope & Deliverables
+
+**Scope**
+
+* Listener Features: Music streaming, playlist creation, search filters, personalized recommendations.
+
+* Artist Features: Music upload, promotional features.
+
+* Admin Panel: User and content management, analytics dashboard.
+
