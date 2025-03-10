@@ -9,6 +9,7 @@
 
 
 1. Project Manager
+
 📌 Responsibilities:
 * Define project scope, goals, and deliverables.
 * Manage timelines, tasks, and team collaboration.
@@ -16,6 +17,7 @@
 * Handle documentation and overall project organization.
 
 2. Developer
+
 📌 Responsibilities:
 * Develop and maintain both frontend and backend of the platform.
 * Implement APIs for music streaming, user authentication, and recommendations.
@@ -23,6 +25,7 @@
 * Optimize performance and scalability of the system.
 
 3. Quality Assurance
+
 📌 Responsibilities:
 * Develop and execute test plans and cases.
 * Perform functional, regression, and performance testing.
@@ -30,6 +33,7 @@
 * Validate user experience and responsiveness across devices.
 
 4. UI/UX Designer
+
 📌 Responsibilities:
 * Create user-friendly and visually appealing designs.
 * Develop wireframes, prototypes, and final UI components.
