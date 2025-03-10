@@ -81,3 +81,6 @@ The music streaming platform aims to bridge the gap between artists and listener
 
 * Testing Tools: Postman, Trello
 
+**Budget Requirements**
+|Category | Cost
+|-----------------|-----------------
