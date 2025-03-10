@@ -3,7 +3,7 @@
 - [Team Structure & Roles](Team-Structure-&-Roles)
 - [Project Goals and Planning](Project-Goals-and-Planning)
 
-## Explore
+## Software Requirement Specification (SRS)
 - [Functional requirements](Functional-requirements)
 - [Non-Functional requirements](Non-Functional-requirements)
 - [UML diagram](UML-diagram)
