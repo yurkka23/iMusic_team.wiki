@@ -1,7 +1,5 @@
 ## IMusic
 - [Home](Home)
-
-## Team
 - [Team Structure & Roles](Team-Structure-&-Roles)
 
 ## Explore
