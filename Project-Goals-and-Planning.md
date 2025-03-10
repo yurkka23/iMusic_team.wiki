@@ -59,5 +59,25 @@ The music streaming platform aims to bridge the gap between artists and listener
 
 
 
+### 4. Required Resources & Needs
 
+**People & Roles**
+
+* Project Manager (PM): Oversees project execution, timeline, and stakeholder communication.
+
+* Full Stack Developer: Develops front-end and back-end functionalities.
+
+* QA Engineer: Ensures software quality through rigorous testing.
+
+* UI/UX Designer: Designs user-friendly interfaces and enhances user experience.
+
+**Tools & Technology**
+
+* Backend: .NET
+
+* Frontend: Angular
+
+* Database: Microsoft Server
+
+* Testing Tools: Postman, Trello
 
