@@ -84,3 +84,7 @@ The music streaming platform aims to bridge the gap between artists and listener
 **Budget Requirements**
 |Category | Cost
 |-----------------|-----------------
+|Development| $X 
+|Design | $X 
+|Testing | $X 
+|Hosting & Infrastructure | $X 
