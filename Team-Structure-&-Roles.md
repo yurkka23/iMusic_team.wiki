@@ -1,7 +1,7 @@
 
 | **Role**                 | **Name**            
 |--------------------------|------------------
-| **Project Manager(s)**   | Sofia Zahakailo/Maria Malashniak 
+| **Project Manager(s)**   | Sofia Zahakailo / Maria Malashniak / Yurii Karabin
 | **Full Stack Developer** | Yurii Karabin
 | **QA Engineer**          | Sofia Zahakailo
 | **UI/UX Designer**       | Maria Malashniak
