@@ -48,3 +48,16 @@ The music streaming platform aims to bridge the gap between artists and listener
 
 * Admin Panel: User and content management, analytics dashboard.
 
+
+**Key Deliverables**
+
+| Deliverable      | Description                               | Estimated Cost | Estimated Time | Status  |
+|-----------------|-------------------------------------------|---------------|----------------|---------|
+| Minimal Viable Product Development | Core features (streaming, search, playlists) | $X            | 8 weeks        | In progress |
+| UI/UX Design    | Wireframes, prototypes, and final UI     | $X            | 1 weeks        | In progress |
+| Testing & QA    | Functional and performance testing       | $X            | 3 weeks        | Pending |
+
+
+
+
+
