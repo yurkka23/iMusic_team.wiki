@@ -1,8 +1,8 @@
 # Project Chapter
 
-1. Project Purpose
+### 1. Project Purpose
 
-Why is this project important?
+**Why is this project important?**
 
 The music streaming platform aims to bridge the gap between artists and listeners, providing an interactive space for discovering new music while offering a personalized experience. This platform solves the issue of limited exposure for artists and fragmented discovery options for listeners.
 
