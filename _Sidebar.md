@@ -1,6 +1,7 @@
 ## IMusic
 - [Home](Home)
 - [Team Structure & Roles](Team-Structure-&-Roles)
+- [Project Chapter](Project-Chapter)
 
 ## Explore
 - [Functional requirements](Functional-requirements)
