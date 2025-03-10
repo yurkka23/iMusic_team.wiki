@@ -107,3 +107,14 @@ The music streaming platform aims to bridge the gap between artists and listener
 | Development | Developer | PM | Designer, QA | Stakeholders
 | Testing | QA Engineer | PM | Developer | Stakeholders
 | Design | Designer | PM | Developer | Stakeholders
+
+### 6. Project Milestones & Timeline
+
+**Key Milestones**
+| Milestone | Description | Due Date | Status 
+|-----------------|-----------------|-----------------|-----------------
+| Project Kickoff | Define scope and goals | [Date] | Pending
+| MVP Development | Build initial version | [Date] | Pending 
+| Beta Testing | Test with real users | [Date] | Pending 
+| Official Launch | Public release | [Date] | Pending 
+
