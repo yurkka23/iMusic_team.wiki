@@ -59,35 +59,21 @@ The music streaming platform aims to bridge the gap between artists and listener
 
 
 
-### 4. Required Resources & Needs
+### 4. Target Audience
+The primary users of the music streaming platform are:
 
-**People & Roles**
+**Listeners **
+* Music enthusiasts looking for easy access to songs and albums.
+* Users who want personalized recommendations and playlists.
+* People who enjoy discovering new and emerging artists.
 
-* Project Manager (PM): Oversees project execution, timeline, and stakeholder communication.
+**Artists**
+* Independent and professional musicians who want to promote their music.
+* Artists looking for a direct connection with their audience.
+* Those who want insights into their listeners' preferences and engagement.
 
-* Full Stack Developer: Develops front-end and back-end functionalities.
 
-* QA Engineer: Ensures software quality through rigorous testing.
 
-* UI/UX Designer: Designs user-friendly interfaces and enhances user experience.
-
-**Tools & Technology**
-
-* Backend: .NET
-
-* Frontend: Angular
-
-* Database: Microsoft Server
-
-* Testing Tools: Postman, Trello
-
-**Budget Requirements**
-|Category | Cost
-|-----------------|-----------------
-|Development| $X 
-|Design | $X 
-|Testing | $X 
-|Hosting & Infrastructure | $X 
 
 ### 5. Project Stakeholders
 
@@ -108,13 +94,19 @@ The music streaming platform aims to bridge the gap between artists and listener
 | Testing | QA Engineer | PM | Developer | Stakeholders
 | Design | Designer | PM | Developer | Stakeholders
 
-### 6. Project Milestones & Timeline
+### 6. Project Constraints
+**Time Constraints**
+* MVP launch should happen within X months to capture market interest.
+* Beta testing phase should last X weeks to collect feedback.
 
-**Key Milestones**
-| Milestone | Description | Due Date | Status 
-|-----------------|-----------------|-----------------|-----------------
-| Project Kickoff | Define scope and goals | [18.03.2025] | Done
-| MVP Development | Build initial version | [19.05.2025] | In progress 
-| Beta Testing | Test with real users | [16.06.2025] | Pending 
-| Official Launch | Public release | [01.07.2025] | Pending 
+**Budget Constraints**
+* Development, design, and infrastructure costs are capped at $XX,XXX.
+* Limited budget for initial marketing and promotional activities.
 
+**Technical Constraints**
+* Must support web and mobile platforms with a responsive design.
+* Scalable architecture to handle high user traffic.
+* Compliance with music licensing laws and data privacy regulations.
+
+**Resource Constraints**
+* Small development team with limited capacity for extra features.
