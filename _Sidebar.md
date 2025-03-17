@@ -2,6 +2,9 @@
 - [Home](Home)
 - [Team Structure & Roles](Team-Structure-&-Roles)
 - [Project Goals and Planning](Project-Goals-and-Planning)
+- [Project Plan and Resource Allocation](Project-Plan-and-Resource-Allocation)
+- [Requirements Engineering](Requirements-Engineering)
+- [UI/UX Design and Prototyping](UI/UX-Design-and-Prototyping)
 
 ## Software Requirement Specification (SRS)
 - [Functional requirements](Functional-requirements)
