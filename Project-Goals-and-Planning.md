@@ -113,8 +113,8 @@ The music streaming platform aims to bridge the gap between artists and listener
 **Key Milestones**
 | Milestone | Description | Due Date | Status 
 |-----------------|-----------------|-----------------|-----------------
-| Project Kickoff | Define scope and goals | [Date] | Pending
-| MVP Development | Build initial version | [Date] | Pending 
-| Beta Testing | Test with real users | [Date] | Pending 
-| Official Launch | Public release | [Date] | Pending 
+| Project Kickoff | Define scope and goals | [18.03.2025] | Done
+| MVP Development | Build initial version | [19.05.2025] | In progress 
+| Beta Testing | Test with real users | [16.06.2025] | Pending 
+| Official Launch | Public release | [01.07.2025] | Pending 
 
