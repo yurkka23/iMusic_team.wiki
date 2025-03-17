@@ -62,7 +62,7 @@ The music streaming platform aims to bridge the gap between artists and listener
 ### 4. Target Audience
 The primary users of the music streaming platform are:
 
-**Listeners **
+**Listeners**
 * Music enthusiasts looking for easy access to songs and albums.
 * Users who want personalized recommendations and playlists.
 * People who enjoy discovering new and emerging artists.
