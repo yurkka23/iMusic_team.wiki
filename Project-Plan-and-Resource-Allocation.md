@@ -56,7 +56,6 @@
 *  Designer- 2000 $ x 1 x 1 month
 *  QA - 2000 $ x 1 x 3 month
 *  PM - 1000 $ x 1 x 3 month
-ETA - 3 month
 > ETA Total cost:
 23000 $
 
