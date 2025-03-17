@@ -52,21 +52,21 @@
 
 # Budget Estimation
 1. Salaries:
-> Fullstack engineer - 2000 $ x 2 x 3 month
-> Designer- 2000 $ x 1 x 1 month
-> QA - 2000 $ x 1 x 3 month
-> PM - 1000 $ x 1 x 3 month
+*  Fullstack engineer - 2000 $ x 2 x 3 month
+*  Designer- 2000 $ x 1 x 1 month
+*  QA - 2000 $ x 1 x 3 month
+*  PM - 1000 $ x 1 x 3 month
 ETA - 3 month
 ETA Total cost:
 23000 $
 
 2. Licences, hosting:
-> Hosting - 1000 $
-> Licences - 1000 $
+*  Hosting - 1000 $
+*  Licences - 1000 $
 ETA Total cost:
 2000 $
 
-2. Marketing:
+3. Marketing:
 ETA Total cost:
 5000 $
 
