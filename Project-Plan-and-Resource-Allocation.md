@@ -5,8 +5,49 @@
 ![image](https://github.com/user-attachments/assets/877ded44-3831-401f-8cfa-e265346b98fd)
 
 ## Human Resources
+* Project Initiation & Planning: Sofia Zahakailo, Maria Malashniak, Yurii Karabin, Bohdan Mandziuvatyi (all involved in defining scope and plan)
+* UI/UX Design Phase: Maria Malashniak (primary focus), with input from Sofia Zahakailo (for usability feedback).
+* Frontend Development Phase: Yurii Karabin, Bohdan Mandziuvatyi (primary focus), with input from Maria Malashniak (for design implementation).
+* Backend Development Phase: Yurii Karabin, Bohdan Mandziuvatyi (primary focus).
+* Integration Phase: Yurii Karabin, Bohdan Mandziuvatyi (primary focus), with support from Maria Malashniak (for UI adjustments).
+* Testing Phase: Sofia Zahakailo (primary focus), with support from Yurii Karabin and Bohdan Mandziuvatyi (for bug fixing).
+* Documentation & Project Management: Sofia Zahakailo, Maria Malashniak, Yurii Karabin, Bohdan Mandziuvatyi (contributing to technical documentation).
 
 ## Tech Resources
+* Development Environment:
+* * Operating Systems: Windows
+* * Integrated Development Environments (IDEs): VS, VS Code
+* * Version Control: Git, GitHub
+
+* Frontend Technologies:
+* * Languages: HTML, CSS, JavaScript, TypeScript
+* * Frameworks/Libraries: Angular, Material UI
+
+* Backend Technologies:
+* * Languages: C#, SQL
+* * Frameworks: .Net Core
+* * Databases: Microsoft Sql Server
+* * APIs: RESTful APIs
+
+* Testing Tools:
+* * Unit Testing Frameworks: Xunit / Nunit
+
+* UI/UX Design Tools:
+* * Wireframing Tools: Figma
+* * Prototyping Tools: Figma
+
+* Project Management and Collaboration Tools:
+* * Task Management: Trello
+* * Communication: Telegram
+* * Documentation: GitHub Wiki
+
+* Deployment Environment
+* * Platform: Azure
 
 ## Financial Resources
+* Salaries for team members
+* Marketing and advertising costs
+* Hosting and infrastructure costs
+* Software licenses and tools
 
+# Budget Estimation
