@@ -42,16 +42,19 @@ The music streaming platform aims to bridge the gap between artists and listener
 
 
 ### 3. Expected Outcomes
+
 📌 For Listeners:
 
 * Easy and fast access to a diverse music library.
 * Discovery of new and trending artists through smart recommendations.
 * Personalized playlists and seamless user experience.
+
 📌 For Artists:
 
 * A new revenue stream through streaming and promotional tools.
 * Increased visibility and audience engagement.
 * Access to listener analytics to understand their audience better.
+
 📌 For the Platform:
 
 * High user engagement and retention rates.
