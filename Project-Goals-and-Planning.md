@@ -41,24 +41,22 @@ The music streaming platform aims to bridge the gap between artists and listener
 📌 Platform uptime and performance metrics.
 
 
-### 3. Project Scope & Deliverables
+### 3. Expected Outcomes
+📌 For Listeners:
 
-**Scope**
+* Easy and fast access to a diverse music library.
+* Discovery of new and trending artists through smart recommendations.
+* Personalized playlists and seamless user experience.
+📌 For Artists:
 
-* Listener Features: Music streaming, playlist creation, search filters, personalized recommendations.
+* A new revenue stream through streaming and promotional tools.
+* Increased visibility and audience engagement.
+* Access to listener analytics to understand their audience better.
+📌 For the Platform:
 
-* Artist Features: Music upload, promotional features.
-
-* Admin Panel: User and content management, analytics dashboard.
-
-
-**Key Deliverables**
-
-| Deliverable      | Description                               | Estimated Cost | Estimated Time | Status  |
-|-----------------|-------------------------------------------|---------------|----------------|---------|
-| Minimal Viable Product Development | Core features (streaming, search, playlists) | $X            | 8 weeks        | In progress |
-| UI/UX Design    | Wireframes, prototypes, and final UI     | $X            | 1 weeks        | In progress |
-| Testing & QA    | Functional and performance testing       | $X            | 3 weeks        | Pending |
+* High user engagement and retention rates.
+* A growing community of both listeners and artists.
+* A scalable and profitable business model for future growth.
 
 
 
