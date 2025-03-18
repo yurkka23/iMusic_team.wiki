@@ -9,7 +9,7 @@
 * As a user, I want to change my password from my account settings.
 * As a user, I want my password to be validated for complexity during registration.
 * As a user, I want my account to be temporarily locked after multiple failed login attempts.
-* As a user, I want to log in using Google or Facebook for convenience.
+* As a user, I want to log in using Google or Email for convenience.
 * As an admin, I want to view the list of registered users.
 
 ## Viewing Music Content
