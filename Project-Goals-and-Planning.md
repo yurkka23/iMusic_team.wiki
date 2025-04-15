@@ -1,5 +1,3 @@
-# Project Board
-https://trello.com/b/vGXTDB9z/imusic
 
 # Project Chapter
 
