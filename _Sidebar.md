@@ -6,6 +6,8 @@
 - [Project Plan and Resource Allocation](Project-Plan-and-Resource-Allocation)
 - [Requirements Engineering](Requirements-Engineering)
 - [UI/UX Design and Prototyping](UI-UX-Design-and-Prototyping)
+## Testing docs
+- [Manual test cases](Manual-test-cases)
 - [Smoke Testing](Smoke-Testing)
 
 
