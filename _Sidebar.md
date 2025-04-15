@@ -5,6 +5,7 @@
 - [Project Plan and Resource Allocation](Project-Plan-and-Resource-Allocation)
 - [Requirements Engineering](Requirements-Engineering)
 - [UI/UX Design and Prototyping](UI-UX-Design-and-Prototyping)
+- [Smoke Testing](Smoke-Testing)
 
 ## Software Requirement Specification (SRS)
 - [Functional requirements](Functional-requirements)
