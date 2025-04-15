@@ -24,8 +24,6 @@ Smoke testing was manually executed for the IMusic. Was walked through key user 
 | SMK-16 | User Profile      | Promote user to singer role                  | ❌     | Change not persisted                                  | Medium   | Open        |
 | SMK-17 | Song Upload       | Upload song (artist role)                    | ❌     | Upload accepts invalid formats (e.g., .txt)           | High     | Open        |
 | SMK-18 | Song Upload       | Upload validation: file type and size        | ❌     | No restrictions on file type or size                  | High     | Open        |
-| SMK-19 | Navigation        | Navigate via menu (Home → Playlist → Upload) | ✅     | All pages accessible and load fast                    | –        | –           |
-| SMK-20 | UI Responsiveness | Open mobile view                             | ✅     | Responsive layout functions correctly                 | –        | –           |
-| SMK-21 | Notifications     | View user notifications                      | ✅     | Notifications displayed and marked as read            | –        | –           |
+| SMK-19 | Navigation        | Navigate via menu (Home → Playlist → Upload) | ✅     | All pages accessible and load fast                    | –        | –           |          
 
 ***
