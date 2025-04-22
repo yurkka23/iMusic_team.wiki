@@ -3,7 +3,7 @@ Smoke testing ensures that the core functionalities of the application work afte
 
 Smoke testing was manually executed for the IMusic. Was walked through key user scenarios such as authentication, audio playback, playlist management, profile actions, and file uploads. The outcomes were recorded with [notes](https://www.notion.so/1dd7f0f41a09804ca082c2798459c5c6?v=1dd7f0f41a098135a817000c87a8b727&pvs=4), priorities, and statuses for each test case.
 
-## Detailed Test Results
+# Detailed Test Results
 Each test case includes its unique ID, name, steps, expected result, actual result, priority, status, and any relevant notes.
 
 ## Authentication
@@ -13,7 +13,6 @@ Steps:
 * Navigate to the registration page.  
 * Enter valid user details (username, email, password).  
 * Submit the registration form.  
-
 Expected Result: User is successfully registered.  
 Actual Result: Passed  
 Priority: Medium  
@@ -89,7 +88,7 @@ Steps:
 
 Expected Result: Track is added to the selected playlist.  
 Actual Result: Failed  
-Priority: High  
+Priority: Medium  
 Status: In Progress  
 Notes: Button does not trigger any action.  
 
@@ -208,7 +207,7 @@ Steps:
   
 Expected Result: User's role is updated to singer.  
 Actual Result: Failed  
-Priority: High  
+Priority: Medium  
 Status: In Progress  
 Notes: Change not persisted after page reload.  
 
@@ -244,7 +243,8 @@ ID | D1
 Description | CAPTCHA and email/phone format checks are missing.
 Preconditions | User is on the login page
 Steps | 1.Enter invalid data 2.Click 'Login'
-Expected | Validation errors are displayed; CAPTCHA is required.
+Expected Result | Validation errors are displayed; CAPTCHA is required.
+Actual Result | Form does not submit, but no CAPTCHA or validation messages appear.
 Status | Fail
 Priority | High
 
@@ -255,9 +255,10 @@ ID | D2
 Description | Add to playlist button does not trigger any action
 Preconditions | Logged in and adding a song to playlist
 Steps | Click 'Add to Playlist' 
-Expected | Song should be added to selected playlist, feedback shown
+Expected Result | Song should be added to selected playlist, feedback shown
+Actual Result | Button does not trigger any action
 Status | Fail
-Priority | High
+Priority | Medium
 
 ## DEFECT 3
 Section | Details
@@ -266,7 +267,8 @@ ID | D3
 Description | Song upload accepts invalid file formats (e.g., .txt)
 Preconditions | Logged in as artist
 Steps | 1.Navigate to the upload section 2.Upload a song (invalid file format).
-Expected | Error message: System should reject invalid formats.
+Expected Result | Error message: System should reject invalid formats.
+Actual Result | Upload accepts invalid formats (e.g., .txt)
 Status | Fail
 Priority | High
 
@@ -277,6 +279,7 @@ ID | D4
 Description | Promoting a user to singer role is not persisted
 Preconditions | Admin logged in, user exists
 Steps | 1.Promote user 2.Refresh or revisit page
-Expected | User role updated and retained
+Expected Result | User role updated and retained
+Actual Result | Change not persisted after page reload
 Status | Fail
-Priority | High
+Priority | Medium
