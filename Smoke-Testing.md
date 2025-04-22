@@ -6,9 +6,8 @@ Smoke testing was manually executed for the IMusic. Was walked through key user 
 ## Detailed Test Results
 Each test case includes its unique ID, name, steps, expected result, actual result, priority, status, and any relevant notes.
 
-### Authentication
-
-SMK-01: Register New User  
+## Authentication
+### SMK-01: Register New User  
 Module: Authentication  
 Steps:  
 * Navigate to the registration page.  
@@ -20,7 +19,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-02: Login with Valid Data  
+### SMK-02: Login with Valid Data  
 Module: Authentication  
 Steps:  
 * Navigate to the login page.
@@ -32,7 +31,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-03: Sign in with Empty Form  
+### SMK-03: Sign in with Empty Form  
 Module: Authentication  
 Steps:  
 * Navigate to the login page.
@@ -44,7 +43,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-04: CAPTCHA & Input Validation During Registration  
+### SMK-04: CAPTCHA & Input Validation During Registration  
 Module: Authentication  
 Steps:  
 * Navigate to the registration page.
@@ -57,7 +56,7 @@ Priority: High
 Status: In Progress  
 Notes: CAPTCHA and email/phone format checks are missing.  
 
-SMK-05: Logout  
+### SMK-05: Logout  
 Module: Authentication  
 Steps:  
 * Click on the user profile icon.
@@ -68,8 +67,8 @@ Actual Result: Passed
 Priority: Low  
 Status: Completed  
 
-### Playlist  
-SMK-06: Create New Playlist  
+## Playlist  
+### SMK-06: Create New Playlist  
 Module: Playlist  
 Steps:  
 * Navigate to the playlists section.
@@ -81,7 +80,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-07: Add Song to Playlist  
+### SMK-07: Add Song to Playlist  
 Module: Playlist  
 Steps:  
 * Go to playlist 
@@ -95,7 +94,7 @@ Status: In Progress
 Notes: Button does not trigger any action.  
 
 ## Audio Playback  
-SMK-08: Play a Song  
+### SMK-08: Play a Song  
 Module: Audio Playback  
 Steps:  
 * Navigate to a song.
@@ -106,7 +105,7 @@ Actual Result: Passed
 Priority: High  
 Status: Completed  
 
-SMK-09: Pause/Resume Playback  
+### SMK-09: Pause/Resume Playback  
 Module: Audio Playback  
 Steps:  
 * While a song is playing, click the pause button.
@@ -117,7 +116,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-10: Like a Song  
+### SMK-10: Like a Song  
 Module: Audio Playback  
 Steps:  
 * Navigate to a song.  
@@ -128,7 +127,7 @@ Actual Result: Passed
 Priority: Low  
 Status: Completed  
 
-SMK-11: Remove Song from Favorites  
+### SMK-11: Remove Song from Favorites  
 Module: Audio Playback  
 Steps:  
 * Navigate to favorites.
@@ -139,7 +138,7 @@ Actual Result: Passed
 Priority: Low  
 Status: Completed  
 
-SMK-12: Filter Songs by Genre  
+### SMK-12: Filter Songs by Genre  
 Module: Audio Playback  
 Steps:  
 * Navigate to the songs list.
@@ -151,7 +150,7 @@ Priority: Medium
 Status: Completed  
 
 ## User Profile  
-SMK-13: View Profile  
+### SMK-13: View Profile  
 Module: User Profile  
 Steps:  
 * Click on the user profile icon.
@@ -162,7 +161,7 @@ Actual Result: Passed
 Priority: Low  
 Status: Completed  
  
-SMK-14: Edit Profile  
+### SMK-14: Edit Profile  
 Module: User Profile  
 Steps:  
 * Navigate to profile settings.
@@ -174,7 +173,7 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-SMK-15: Upload Profile Image  
+### SMK-15: Upload Profile Image  
 Module: User Profile  
 Steps:  
 * Navigate to profile settings.
@@ -186,8 +185,8 @@ Actual Result: Passed
 Priority: Medium  
 Status: Completed  
 
-## Artist Features  
-SMK-16: Upload Song (Artist Role)  
+## Artist&Admin Features  
+### SMK-16: Upload Song (Artist Role)  
 Module: Artist Upload  
 Steps:  
 * Login as a user with artist permissions.
@@ -200,7 +199,7 @@ Priority: High
 Status: In Progress  
 Notes: Upload accepts invalid formats (e.g., .txt).  
 
-SMK-17: Promote User to Singer Role  
+### SMK-17: Promote User to Singer Role  
 Module: Admin/User Management  
 Steps:  
 * Login as Admin. 
@@ -214,7 +213,7 @@ Status: In Progress
 Notes: Change not persisted after page reload.  
 
 ## Navigation & UI  
-SMK-18: Navigate via Menu (Home → Playlist → Upload)  
+### SMK-18: Navigate via Menu (Home → Playlist → Upload)  
 Module: Navigation  
 Steps:  
 * Open menu.
@@ -232,9 +231,9 @@ This round of smoke testing successfully validated most of the core functionalit
 
 Result | Count
 -- | --
-Passed | 15
+Passed | 14
 Failed | 4
-Total | 19
+Total | 18
 
 
 ***
