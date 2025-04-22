@@ -245,7 +245,6 @@ Preconditions | User is on the login page
 Steps | 1.Enter invalid data 2.Click 'Login'
 Expected Result | Validation errors are displayed; CAPTCHA is required.
 Actual Result | Form does not submit, but no CAPTCHA or validation messages appear.
-Status | Fail
 Priority | High
 
 ## DEFECT 2
@@ -257,7 +256,6 @@ Preconditions | Logged in and adding a song to playlist
 Steps | Click 'Add to Playlist' 
 Expected Result | Song should be added to selected playlist, feedback shown
 Actual Result | Button does not trigger any action
-Status | Fail
 Priority | Medium
 
 ## DEFECT 3
@@ -269,7 +267,6 @@ Preconditions | Logged in as artist
 Steps | 1.Navigate to the upload section 2.Upload a song (invalid file format).
 Expected Result | Error message: System should reject invalid formats.
 Actual Result | Upload accepts invalid formats (e.g., .txt)
-Status | Fail
 Priority | High
 
 ## DEFECT 4
@@ -281,5 +278,4 @@ Preconditions | Admin logged in, user exists
 Steps | 1.Promote user 2.Refresh or revisit page
 Expected Result | User role updated and retained
 Actual Result | Change not persisted after page reload
-Status | Fail
 Priority | Medium
