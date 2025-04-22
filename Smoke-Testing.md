@@ -197,8 +197,8 @@ Notes: Change not persisted after page reload.
 
 ## Navigation & UI
 SMK-18: Navigate via Menu (Home → Playlist → Upload)
-Module: Navigation
-Steps:
+ Module: Navigation
+ Steps:
 * Open menu.
 * Click through Home, Playlist, and Upload links.
 * Expected Result: Each page loads correctly.
@@ -220,7 +220,7 @@ Total | 19
 
 ***
 ## DEFECT 1
-Field | Details
+Section | Details
 -- | --
 ID | D1
 Description | CAPTCHA and email/phone format checks are missing.
@@ -231,7 +231,7 @@ Status | Fail
 Priority | High
 
 ## DEFECT 2
-Field | Details
+Section | Details
 -- | --
 ID | D2
 Description | Add to playlist button does not trigger any action
@@ -242,7 +242,7 @@ Status | Fail
 Priority | High
 
 ## DEFECT 3
-Field | Details
+Section | Details
 -- | --
 ID | D3
 Description | Song upload accepts invalid file formats (e.g., .txt)
@@ -253,7 +253,7 @@ Status | Fail
 Priority | High
 
 ## DEFECT 4
-Field | Details
+Section | Details
 -- | --
 ID | D4
 Description | Promoting a user to singer role is not persisted
