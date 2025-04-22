@@ -236,7 +236,7 @@ Field | Details
 ID | D2
 Description | Add to playlist button does not trigger any action
 Preconditions | Logged in and adding a song to playlist
-Steps | 1.Go to playlist 2.Click 'Add to Playlist' 3.Select song 
+Steps | Click 'Add to Playlist' 
 Expected | Song should be added to selected playlist, feedback shown
 Status | Fail
 Priority | High
