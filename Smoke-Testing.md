@@ -7,204 +7,223 @@ Smoke testing was manually executed for the IMusic. Was walked through key user 
 Each test case includes its unique ID, name, steps, expected result, actual result, priority, status, and any relevant notes.
 
 ### Authentication
-SMK-01: Register New User
-Module: Authentication
-Steps:
-* Navigate to the registration page.
-* Enter valid user details (username, email, password).
-* Submit the registration form.
-Expected Result: User is successfully registered.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-SMK-02: Login with Valid Data
-Module: Authentication
-Steps:
+SMK-01: Register New User  
+Module: Authentication  
+Steps:  
+* Navigate to the registration page.  
+* Enter valid user details (username, email, password).  
+* Submit the registration form.  
+
+Expected Result: User is successfully registered.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+SMK-02: Login with Valid Data  
+Module: Authentication  
+Steps:  
 * Navigate to the login page.
 * Enter valid email and password.
 * Click the login button.
-Expected Result: User is logged in.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-SMK-03: Sign in with Empty Form
-Module: Authentication
-Steps:
+Expected Result: User is logged in.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+SMK-03: Sign in with Empty Form  
+Module: Authentication  
+Steps:  
 * Navigate to the login page.
 * Leave email and password fields empty.
 * Click the login button.
-Expected Result: Warning messages are displayed indicating required fields.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-SMK-04: CAPTCHA & Input Validation During Registration
-Module: Authentication
-Steps:
+Expected Result: Warning messages are displayed indicating required fields.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+SMK-04: CAPTCHA & Input Validation During Registration  
+Module: Authentication  
+Steps:  
 * Navigate to the registration page.
 * Enter invalid email and phone number formats.
 * Submit the registration form.
-Expected Result: Validation errors are displayed; CAPTCHA is required.
-Actual Result: Failed
-Priority: High
-Status: In Progress
-Notes: CAPTCHA and email/phone format checks are missing.
 
-SMK-05: Logout
-Module: Authentication
-Steps:
+Expected Result: Validation errors are displayed; CAPTCHA is required.  
+Actual Result: Failed  
+Priority: High  
+Status: In Progress  
+Notes: CAPTCHA and email/phone format checks are missing.  
+
+SMK-05: Logout  
+Module: Authentication  
+Steps:  
 * Click on the user profile icon.
 * Select the logout option.
-Expected Result: User is logged out.
-Actual Result: Passed
-Priority: Low
-Status: Completed
 
-### Playlist
-SMK-06: Create New Playlist
-Module: Playlist
-Steps:
+Expected Result: User is logged out.  
+Actual Result: Passed  
+Priority: Low  
+Status: Completed  
+
+### Playlist  
+SMK-06: Create New Playlist  
+Module: Playlist  
+Steps:  
 * Navigate to the playlists section.
 * Click on 'Create New Playlist'.
 * Enter playlist name and save.
-Expected Result: New playlist is created and listed.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-SMK-07: Add Song to Playlist
-Module: Playlist
-Steps:
+Expected Result: New playlist is created and listed.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+SMK-07: Add Song to Playlist  
+Module: Playlist  
+Steps:  
 * Go to playlist 
 * Click 'Add to Playlist' 
 * Select song
-Expected Result: Track is added to the selected playlist.
-Actual Result: Failed
-Priority: High
-Status: In Progress
-Notes: Button does not trigger any action.
 
-## Audio Playback
-SMK-08: Play a Song
-Module: Audio Playback
-Steps:
+Expected Result: Track is added to the selected playlist.  
+Actual Result: Failed  
+Priority: High  
+Status: In Progress  
+Notes: Button does not trigger any action.  
+
+## Audio Playback  
+SMK-08: Play a Song  
+Module: Audio Playback  
+Steps:  
 * Navigate to a song.
 * Click the play button.
-Expected Result: Song starts playing.
-Actual Result: Passed
-Priority: High
-Status: Completed
 
-SMK-09: Pause/Resume Playback
-Module: Audio Playback
-Steps:
+Expected Result: Song starts playing.  
+Actual Result: Passed  
+Priority: High  
+Status: Completed  
+
+SMK-09: Pause/Resume Playback  
+Module: Audio Playback  
+Steps:  
 * While a song is playing, click the pause button.
 * Click the play button again.
-Expected Result: Song pauses and resumes from the same position.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
+ 
+Expected Result: Song pauses and resumes from the same position.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
 
-SMK-10: Like a Song
-Module: Audio Playback
-Steps:
-* Navigate to a song.
-* Click the 'Like' button.
-Expected Result: Song is added to favorites.
-Actual Result: Passed
-Priority: Low
-Status: Completed
+SMK-10: Like a Song  
+Module: Audio Playback  
+Steps:  
+* Navigate to a song.  
+* Click the 'Like' button.  
 
-SMK-11: Remove Song from Favorites
-Module: Audio Playback
-Steps:
+Expected Result: Song is added to favorites.  
+Actual Result: Passed  
+Priority: Low  
+Status: Completed  
+
+SMK-11: Remove Song from Favorites  
+Module: Audio Playback  
+Steps:  
 * Navigate to favorites.
 * Click 'Remove' on a song.
-Expected Result: Song is removed from favorites.
-Actual Result: Passed
-Priority: Low
-Status: Completed
 
-SMK-12: Filter Songs by Genre
-Module: Audio Playback
-Steps:
+Expected Result: Song is removed from favorites.  
+Actual Result: Passed  
+Priority: Low  
+Status: Completed  
+
+SMK-12: Filter Songs by Genre  
+Module: Audio Playback  
+Steps:  
 * Navigate to the songs list.
 * Apply genre filter.
-Expected Result: Songs are filtered by selected genre.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-## User Profile
-SMK-13: View Profile
-Module: User Profile
-Steps:
+Expected Result: Songs are filtered by selected genre.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+## User Profile  
+SMK-13: View Profile  
+Module: User Profile  
+Steps:  
 * Click on the user profile icon.
 * Select 'View Profile'.
-Expected Result: User profile information is displayed.
-Actual Result: Passed
-Priority: Low
-Status: Completed
-
-SMK-14: Edit Profile
-Module: User Profile
-Steps:
+  
+Expected Result: User profile information is displayed.  
+Actual Result: Passed  
+Priority: Low  
+Status: Completed  
+ 
+SMK-14: Edit Profile  
+Module: User Profile  
+Steps:  
 * Navigate to profile settings.
 * Update user information.
 * Save changes.
-Expected Result: Profile information is updated.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-SMK-15: Upload Profile Image
-Module: User Profile
-Steps:
+Expected Result: Profile information is updated.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+SMK-15: Upload Profile Image  
+Module: User Profile  
+Steps:  
 * Navigate to profile settings.
 * Upload an image file.
 * Save changes.
-Expected Result: Profile image is previewed and saved.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
 
-## Artist Features
-SMK-16: Upload Song (Artist Role)
-Module: Artist Upload
-Steps:
+Expected Result: Profile image is previewed and saved.  
+Actual Result: Passed  
+Priority: Medium  
+Status: Completed  
+
+## Artist Features  
+SMK-16: Upload Song (Artist Role)  
+Module: Artist Upload  
+Steps:  
 * Login as a user with artist permissions.
 * Navigate to the upload section
 * Upload a song (invalid file format).
-Expected Result: System should reject invalid formats.
-Actual Result: Failed
-Priority: High
-Status: In Progress
-Notes: Upload accepts invalid formats (e.g., .txt).
+  
+Expected Result: System should reject invalid formats.  
+Actual Result: Failed  
+Priority: High  
+Status: In Progress  
+Notes: Upload accepts invalid formats (e.g., .txt).  
 
-SMK-17: Promote User to Singer Role
-Module: Admin/User Management
-Steps:
-* Login as Admin.
+SMK-17: Promote User to Singer Role  
+Module: Admin/User Management  
+Steps:  
+* Login as Admin. 
 * Locate a regular user in the user management panel.
 * Click to promote user to singer.
-Expected Result: User's role is updated to singer.
-Actual Result: Failed
-Priority: High
-Status: In Progress
-Notes: Change not persisted after page reload.
+  
+Expected Result: User's role is updated to singer.  
+Actual Result: Failed  
+Priority: High  
+Status: In Progress  
+Notes: Change not persisted after page reload.  
 
-## Navigation & UI
-SMK-18: Navigate via Menu (Home → Playlist → Upload)
- Module: Navigation
- Steps:
+## Navigation & UI  
+SMK-18: Navigate via Menu (Home → Playlist → Upload)  
+Module: Navigation  
+Steps:  
 * Open menu.
 * Click through Home, Playlist, and Upload links.
 * Expected Result: Each page loads correctly.
-Actual Result: Passed
-Priority: Medium
-Status: Completed
+
+Actual Result: Passed  
+Priority: Medium   
+Status: Completed   
 
 
 ***
