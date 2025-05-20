@@ -23,3 +23,6 @@
 - [Deployment model](Deployment-model)
 - [Analytics model](Analytics-model)
 - [Monitoring & Alerting model](Monitoring-&-Alerting-model)
+
+## Release Process
+- [Continuous Delivery process](Continuous-Delivery-process)
